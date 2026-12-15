@@ -2,7 +2,7 @@
 <html lang="es-NI">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="release" content="sesion1-historias-fechadas-20261215"><meta name="theme-color" content="#111f6f"><meta name="description" content="Sesión 1 · Aspectos básicos de la estrategia empresarial y diagnóstico · Maestría en Gerencia de Proyectos, UAM.">
+<meta name="release" content="sesion1-historias-pantalla-completa-20261215"><meta name="theme-color" content="#111f6f"><meta name="description" content="Sesión 1 · Aspectos básicos de la estrategia empresarial y diagnóstico · Maestría en Gerencia de Proyectos, UAM.">
 <title>Aspectos básicos de la estrategia empresarial · Sesión 1 UAM</title>
 <style>
 :root{--ink:#152f36;--muted:#4d6664;--teal:#17685d;--sea:#173d42;--night:#102a32;--sage:#a7d6bb;--gold:#ddbc82;--line:#d7e1d8;--cream:#fcfcf6;--pale:#eaf1e6;--sand:#f4eee3;--pad:clamp(20px,3.2vw,64px);font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink);background:#e4ebe4}
@@ -107,6 +107,52 @@ aside .scene{position:relative;aspect-ratio:8/5;margin:1rem 0 .55rem;background:
 .business-replay[hidden]{display:none}
 @media(max-width:560px){.business-timeline{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.business-card{transition:none}}
+
+.target-s1 #processSteps.business-screen{
+ position:fixed;inset:0;margin:0;width:100%;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;overflow:hidden;
+ --story-pad:clamp(16px,3vw,108px);--story-text:clamp(1rem,1.65vw,3rem);
+}
+.target-s1 #processSteps.business-screen[open]{display:flex;flex-direction:column}
+.target-s1 .business-screen .proc-header{flex:none;position:static;padding:clamp(9px,1.3vw,34px) var(--story-pad);gap:.6rem}
+.target-s1 .business-screen .proc-headerline p{font-size:clamp(.74rem,1.05vw,1.95rem);margin:0}
+.target-s1 .business-screen .proc-header button,.target-s1 .business-screen .proc-actions button{
+ font-size:clamp(.84rem,1.15vw,2.12rem);padding:.48em .72em;
+}
+.target-s1 .business-screen .proc-tabs{gap:.42em}
+.target-s1 .business-screen .proc-body{
+ flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;
+ align-content:start;gap:clamp(14px,1.5vw,42px);padding:clamp(15px,1.65vw,48px) var(--story-pad);
+}
+.target-s1 .business-screen .proc-eyebrow{font-size:clamp(.72rem,1.05vw,2rem);margin:0 0 .38em}
+.target-s1 .business-screen #procTitle{
+ max-width:none;font-size:clamp(1.9rem,3.95vw,7.1rem);line-height:1.06;margin:0;letter-spacing:-.035em;
+}
+.target-s1 .business-screen .business-narrative{gap:clamp(10px,1vw,30px)}
+.target-s1 .business-screen .business-beat{padding:clamp(12px,1.25vw,36px)}
+.target-s1 .business-screen .business-beat p{font-size:var(--story-text);line-height:1.4;max-width:none}
+.target-s1 .business-screen .business-beat .business-step{font-size:clamp(.73rem,1vw,1.9rem);margin-bottom:.4em}
+.target-s1 .business-screen .business-timeline{gap:.55em;margin:.62em 0;font-size:var(--story-text)}
+.target-s1 .business-screen .business-timeline strong{font-size:.91em}
+.target-s1 .business-screen .business-timeline span{font-size:.85em}
+.target-s1 .business-screen .business-timeline li{padding:.42em .58em}
+.target-s1 .business-screen .business-beat .business-source{font-size:clamp(.74rem,1vw,1.85rem);margin-top:.55em}
+.target-s1 .business-screen .business-beat .business-moral{margin-top:.72em;padding:.55em .70em}
+.target-s1 .business-screen .business-beat .business-bridge{margin-top:.68em}
+.target-s1 .business-screen .business-reveal,.target-s1 .business-screen .business-replay{font-size:clamp(.88rem,1.22vw,2.22rem)}
+.target-s1 .business-screen .proc-actions{flex:none;border-top:1px solid #cbd7ea;padding:clamp(7px,.9vw,27px) var(--story-pad);background:#f8f9fe}
+@media(min-width:920px){
+ .target-s1 .business-screen .proc-header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;column-gap:clamp(14px,2vw,50px);align-items:center}
+ .target-s1 .business-screen .proc-headerline{display:contents}
+ .target-s1 .business-screen .proc-headerline p{grid-area:1/1}
+ .target-s1 .business-screen .proc-tabs{grid-area:1/2}
+ .target-s1 .business-screen #procClose{grid-area:1/3}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"]{grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);grid-template-areas:"scene lesson" "outcome lesson" "replay replay";align-items:start}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"] .business-continuation{display:contents}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"] .business-scene{grid-area:scene}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"] .business-outcome{grid-area:outcome}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"] .business-lesson{grid-area:lesson;align-self:stretch}
+ .target-s1 .business-screen .business-narrative[data-full-story="true"] .business-replay{grid-area:replay}
+}
 </style><style>#classClock .time{font-variant-numeric:tabular-nums;font-weight:750;font-size:clamp(3rem,9vw,5rem);margin:.45em 0 .24em}
 #classClock .timectrl{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}#classClock select,#classGlossary input{padding:.55em;border:1px solid #72867b;border-radius:7px;background:#f9fbf4;color:#102a32}
 #classGlossary input{width:100%;margin:.4em 0}#classGlossary dt{font-weight:750;color:#17685d;margin:.9em 0 .2em}#classGlossary dd{margin:0;line-height:1.45}
@@ -374,7 +420,7 @@ let processStep=0,processOrigin=null,rows=PROCESS_STEPS;
 const businessReveals=Array(BUSINESS_STORIES.length).fill(0);
 function businessStory(row,i,crown){
  const body=el('section',null,'business-narrative');
- const scene=el('section',null,'business-beat');
+ const scene=el('section',null,'business-beat business-scene');
  scene.append(el('p','01 · El punto de partida','business-step'),el('p',row.setup));
  const reveal=procButton('','business-reveal'),beat=el('section',null,'business-beat business-outcome'),take=el('section',null,'business-beat business-lesson');
  reveal.setAttribute('aria-controls','businessStoryNext');
@@ -388,14 +434,14 @@ function businessStory(row,i,crown){
  take.append(el('p','03 · La conexión con '+row.label.toLowerCase(),'business-step'),el('p',row.lesson),moral,el('p',row.bridge,'business-bridge'));
  continuation.append(beat,take);
  function update(){
-  const phase=businessReveals[i];beat.hidden=phase<1;take.hidden=phase<2;
+  const phase=businessReveals[i];body.dataset.fullStory=String(phase===2);beat.hidden=phase<1;take.hidden=phase<2;
   reveal.setAttribute('aria-expanded',String(phase>0));reveal.hidden=phase===2;
   reveal.textContent=phase===0?'Descubrir qué pasó →':'Conectar con el concepto →';
   replay.hidden=phase!==2;
  }
  reveal.onclick=()=>{const was=businessReveals[i];businessReveals[i]=Math.min(2,was+1);update();const target=was===0?beat:take;target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:'nearest'});};
  const replay=procButton('Contarla por partes ↺','business-replay');
- replay.onclick=()=>{businessReveals[i]=0;update();reveal.focus({preventScroll:true});procDialog.scrollTop=0;};
+ replay.onclick=()=>{businessReveals[i]=0;update();reveal.focus({preventScroll:true});procDialog.scrollTop=0;$('procBody').scrollTop=0;};
  body.append(scene,continuation,reveal,replay);update();return [crown,body];
 }
 function openProcessStory(origin,lesson,i){
@@ -485,7 +531,7 @@ function paintProcess(i){
  }
  $('procPrev').disabled=i===0;
  $('procNext').textContent=i===rows.length-1?'Volver a la lámina':'Siguiente: '+rows[i+1].label+' →';
- procDialog.scrollTop=0;
+ procDialog.scrollTop=0;$('procBody').scrollTop=0;
  if(procDialog.open)title.focus({preventScroll:true});
 }
 function processLauncher(chips,extended=false){
@@ -499,6 +545,7 @@ function processLauncher(chips,extended=false){
  box.append(rail,el('p',extended?'Para seguir la historia desde el inicio, abrí Diagnosticar y avanzá con Siguiente.':'Elegí un paso para abrirlo · Una misma cafetería, cinco pasos.','proc-invite'));return box;
 }
 function buildProcessTabs(){
+ procDialog.classList.toggle('business-screen',rows===BUSINESS_STORIES);
  $('procName').textContent=rows===BUSINESS_STORIES?'Historias reales · De la intuición a la estrategia':rows===STRATEGY_STEPS?'La historia de Ana y el hotel':'Proceso de planificación · La cafetería';
  $('procTabs').replaceChildren(...rows.map((row,i)=>{const b=procButton(row.label);b.onclick=()=>paintProcess(i);return b;}));
 }
