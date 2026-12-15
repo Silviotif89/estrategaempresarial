@@ -1,0 +1,51 @@
+/* Jerarquía editorial inspirada en Estelí: estaciones, temas claros y pausas opcionales. */
+body.esteli-aula{--night:#181127;--bg:#181127;--ink:#261a39;--muted:#514569;--accent:#ad9bff;--line:#d9d0e8;--panel:#f7f0fc;--aqua:#515178;--plum:#392361;--violet:#ad9bff;--coral:#ff716b;background:#181127}
+.esteli-aula .header,.esteli-aula header,.esteli-aula .nav,.esteli-aula body>#nav{color:#fff6ea;background:#181127;border-color:#493b5b}
+.esteli-aula .brand small,.esteli-aula .count{color:#ded3ee}
+.esteli-aula .actionbar button,.esteli-aula .course-link,.esteli-aula .nav button,.esteli-aula .tools button,.esteli-aula .tools a.course-lite{border-color:#554766;background:#251b36;color:#fff6ea;border-radius:999px}
+.esteli-aula .actionbar button:hover,.esteli-aula .course-link:hover,.esteli-aula .nav button:hover,.esteli-aula .tools button:hover,.esteli-aula .tools a.course-lite:hover{background:#403052}
+.esteli-aula .progress{background:#3d314d}.esteli-aula .progress span{background:#ff716b}
+.esteli-aula .stage{position:relative;isolation:isolate;align-content:center;align-items:center;overflow:hidden;width:calc(100% - clamp(20px,4vw,78px));min-height:calc(100svh - 139px);margin:13px auto;border:1px solid #bdb0d2;border-radius:18px;background:#fffbf4;padding:clamp(20px,4vw,65px);color:#251536}
+.esteli-aula .stage[data-tone="opening"]{background:linear-gradient(115deg,#382455 0%,#392361 63%,#4e3678 100%);border-color:#544275;color:#fff6ea}
+.esteli-aula .stage[data-tone="opening"]::before{content:attr(data-number);position:absolute;top:-.23em;left:.04em;font-size:clamp(9rem,20vw,25rem);line-height:1;font-weight:820;letter-spacing:-.1em;color:#ffffff19;z-index:-1;pointer-events:none}
+.esteli-aula .stage[data-tone="opening"]::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:105%;height:71%;left:21%;bottom:-33%;border:2px solid #cbbbff55;border-radius:50%;box-shadow:0 0 0 18px #b3a3ff20,0 0 0 40px #b3a3ff15;transform:rotate(-19deg)}
+.esteli-aula .stage[data-tone="case"]{background:#fff5e3;border-color:#e6c28d}
+.esteli-aula .stage[data-tone="practice"]{background:#eef3e9;border-color:#adccb6}
+.esteli-aula .stage[data-tone="pause"]{background:#eee8fb;border-color:#c5b7e1}
+.esteli-aula .stage .lead{color:#514166}.esteli-aula .stage .label{color:#5b397f}
+.esteli-aula .stage[data-tone="opening"] .lead,.esteli-aula .stage[data-tone="opening"] .label{color:#e3d9ff}
+.esteli-aula .stage[data-tone="case"] .label{color:#7d4b19}.esteli-aula .stage[data-tone="practice"] .label{color:#2b664f}
+.esteli-aula .points li::marker{color:#8b4291}.esteli-aula .stage[data-tone="opening"] .points li::marker{color:#ff9b90}
+.esteli-aula .scene{margin:0;border-color:#655479;background:#251536;box-shadow:0 16px 45px #2619363b}
+.esteli-aula .scene figcaption{color:#e8dff7}.esteli-aula .scene figcaption p{margin:.1rem 0 .65rem}
+.esteli-aula .scene button{border-color:#67547d;background:#382455;color:#fff6ea;padding:.42rem .65rem}
+.esteli-aula .nav #nextSlide{color:#181127;background:#ad9bff;border-color:#ad9bff}.esteli-aula .nav #nextSlide:hover{background:#cfbfff}
+.esteli-aula .hub{color:#fff6ea}.esteli-aula .hub .lead{color:#e1d5f4}
+.esteli-aula .hub>.quiet{color:#d4c8df}.esteli-aula .hub .card{background:#392361;border-color:#624a8a;color:#fff6ea}
+.esteli-aula .hub .card:nth-child(2){background:#523451}.esteli-aula .hub .card:nth-child(3){background:#263e3b}.esteli-aula .hub .card:nth-child(4){background:#4b3a25}
+.esteli-aula .hub .card:hover{border-color:#e4d5ff}.esteli-aula .hub .card p{color:#f0e6ef}.esteli-aula .hub .card strong{color:#f4dcff}
+.esteli-aula dialog{color:#261a39;background:#faf6ff;border-color:#c6b6d9}.esteli-aula dialog button,.esteli-aula dialog select,.esteli-aula dialog .finder{background:#f1e8fa;color:#261a39;border:1px solid #9d89b6}
+.esteli-aula dialog .quiet,.esteli-aula dialog dd{color:#514166}.esteli-aula dialog dt,.esteli-aula dialog a{color:#54387d}.esteli-aula .floating-time{color:#ffbd9a}
+.esteli-aula .class-pause{margin-top:clamp(14px,2vw,27px);max-width:68ch;border:1px solid #aaa0bf;border-radius:12px;color:#34234b;background:#f7f0fc;padding:12px 16px}
+.esteli-aula .class-pause summary{cursor:pointer;font-weight:760;display:list-item;line-height:1.3}
+.esteli-aula .class-pause p{line-height:1.5;margin:.7rem 0}.esteli-aula .pause-options{display:grid;gap:8px}
+.esteli-aula .pause-options button{text-align:left;background:#fffbf4;color:#34234b;border-color:#a292ba}
+.esteli-aula .pause-options button:hover,.esteli-aula .pause-options button[aria-pressed="true"]{background:#e5d9fa;border-color:#644089}
+.esteli-aula [data-feedback]{background:#eae5f6;padding:.55rem .75rem;border-radius:8px;border-left:4px solid #7750ac}
+.esteli-aula [data-feedback][data-correct="true"]{background:#e5f2e5;border-color:#3f7656}
+.esteli-aula .stage .answer{color:#442b5e}
+.esteli-aula.target-s1{--teal:#573578;--sea:#392361;--sage:#ad9bff;--gold:#f3c7aa;--cream:#fffbf4;--pale:#f0e8f9;--sand:#fff2df;--pad:clamp(22px,3.15vw,62px);color:#261a39}
+.esteli-aula.target-s1 main{gap:17px}.esteli-aula.target-s1 .slide,.esteli-aula.target-s1 aside{border-color:#9b88b0}
+.esteli-aula.target-s1 .slide-inner[data-tone="opening"]{color:#fff6ea;background:linear-gradient(117deg,#382455,#392361 67%,#4e3678)}
+.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .lead,.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .kicker,.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .bubble,.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .footnote{color:#e8defe}
+.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .card,.esteli-aula.target-s1 .slide-inner[data-tone="opening"] .inset{color:#281942}
+.esteli-aula.target-s1 .slide-inner[data-tone="case"]{background:#fff4e2}
+.esteli-aula.target-s1 .slide-inner[data-tone="practice"]{background:#edf3ec;--teal:#245c4a}
+.esteli-aula.target-s1 .slide-inner[data-tone="pause"]{background:#eee8fb}
+.esteli-aula.target-s1 .bar span{background:linear-gradient(90deg,#ff716b,#ad9bff)}
+.esteli-aula.target-s1 .tag{color:#5b397f}
+.esteli-aula.target-s1 nav:not(dialog nav){background:#221731;color:#fff6ea;border-color:#564566}.esteli-aula.target-s1 nav #next{background:#ad9bff;color:#211633;border-color:#ad9bff}
+.esteli-aula.target-s1 nav #prev{background:#36274a;color:#fff6ea;border-color:#5c4a71}.esteli-aula.target-s1 nav #counter{color:#f3e8ff}
+.esteli-aula.target-s1 aside .kicker{color:inherit}
+@media(max-width:800px){.esteli-aula .stage{min-height:0}.esteli-aula .stage[data-tone="opening"]::before{top:-.12em}.esteli-aula .scene{max-width:360px}}
+@media(max-height:760px) and (min-width:801px){.esteli-aula .stage{padding:clamp(16px,2.7vw,47px);min-height:calc(100svh - 137px)}.esteli-aula .slide h1{font-size:clamp(2rem,4.65vw,4.35rem)}.esteli-aula .lead{margin:.7rem 0 .9rem}}

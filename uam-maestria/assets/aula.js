@@ -34,6 +34,15 @@
     draw();
   });
   q('clockReset').addEventListener('click',reset);setInterval(draw,160);draw();
+  const stage=document.querySelector('.stage');
+  for(const pause of document.querySelectorAll('.class-pause')){
+    const out=pause.querySelector('[data-feedback]');
+    const opts=[...pause.querySelectorAll('[data-explain]')];
+    for(const opt of opts)opt.addEventListener('click',()=>{
+      for(const choice of opts)choice.setAttribute('aria-pressed',String(choice===opt));
+      out.dataset.correct=opt.dataset.correct;out.hidden=false;out.textContent=opt.dataset.explain;
+    });
+  }
   const slides=[...document.querySelectorAll('[data-slide]')];
   if(!slides.length)return;
   let i=0;
@@ -41,6 +50,7 @@
   function go(next,update=true,focus=false){
     i=Math.max(0,Math.min(next,slides.length-1));
     for(let k=0;k<slides.length;k++){slides[k].hidden=k!==i;slides[k].classList.toggle('enter',k===i)}
+    if(stage) stage.dataset.tone=slides[i].dataset.tone||'theory';
     if(update)history.replaceState(null,'','#p='+(i+1));
     q('count').textContent=(i+1)+' / '+slides.length;q('prevSlide').disabled=i===0;q('nextSlide').disabled=i===slides.length-1;
     q('progress').style.width=((i+1)*100/slides.length)+'%';
